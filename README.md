@@ -89,6 +89,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/Aysuh203/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Aysuh203/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/Aysuh203/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Aysuh203/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Aysuh203/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 ## Matrix
@@ -102,6 +103,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0009-palindrome-number](https://github.com/Aysuh203/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Aysuh203/leetcode-solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/Aysuh203/leetcode-solutions/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Aysuh203/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [2235-add-two-integers](https://github.com/Aysuh203/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Aysuh203/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 ## String
