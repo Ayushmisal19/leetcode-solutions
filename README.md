@@ -51,6 +51,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [1480-running-sum-of-1d-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Aysuh203/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -69,6 +70,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0567-permutation-in-string](https://github.com/Aysuh203/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aysuh203/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Aysuh203/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -87,6 +89,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0414-third-maximum-number](https://github.com/Aysuh203/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0853-car-fleet](https://github.com/Aysuh203/leetcode-solutions/tree/master/0853-car-fleet) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aysuh203/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -182,6 +185,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
