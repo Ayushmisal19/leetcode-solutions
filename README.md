@@ -126,6 +126,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0367-valid-perfect-square](https://github.com/Aysuh203/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [2235-add-two-integers](https://github.com/Aysuh203/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Aysuh203/leetcode-solutions/tree/master/2469-convert-the-temperature) |
+| [3894-traffic-signal-color](https://github.com/Aysuh203/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -140,6 +141,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0424-longest-repeating-character-replacement](https://github.com/Aysuh203/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Aysuh203/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Aysuh203/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3894-traffic-signal-color](https://github.com/Aysuh203/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -186,6 +188,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Aysuh203/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
