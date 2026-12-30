@@ -52,6 +52,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [1480-running-sum-of-1d-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Aysuh203/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -72,6 +73,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0567-permutation-in-string](https://github.com/Aysuh203/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Aysuh203/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Aysuh203/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Aysuh203/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
@@ -144,6 +146,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0424-longest-repeating-character-replacement](https://github.com/Aysuh203/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Aysuh203/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Aysuh203/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Aysuh203/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
@@ -204,6 +207,7 @@ Solutions are added regularly as I solve problems on LeetCode.
 | [0169-majority-element](https://github.com/Aysuh203/leetcode-solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Aysuh203/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aysuh203/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aysuh203/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
